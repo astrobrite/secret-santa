@@ -13,19 +13,19 @@ window.WISHLIST_CONFIG = {
   gifts: [
     {
       name: "Набор чая",
-      description: "набор пакетированного (!) чая с разными вкусами",
+      description: "набор пакетированного (!) чая с разными вкусами",
       image: "gift-mug.svg",
       alt: "Иллюстрация красной кружки с паром"
     },
     {
       name: "Мармелад",
-      description: "мармеладки — наш фаворит в сладостях <3",
+      description: "мармеладки — наш фаворит в сладостях <3",
       image: "gift-marmalade.svg",
       alt: "Иллюстрация банки с разноцветным мармеладом"
     },
     {
       name: "Конфеты",
-      description: "мы любим Snickers, Milky Way и Baby Fox. а ещё Золотую лилию!",
+      description: "мы любим Snickers, Milky Way и Baby Fox. а ещё Золотую лилию!",
       image: "gift-candy-bars.svg",
       alt: "Три яркие иллюстрированные упаковки шоколадных батончиков"
     }

@@ -345,3 +345,7 @@ body { background: var(--pine); }
   .mail-vignette { height: calc(100% - 20px); top: 20px; }
   .bauble-glows { height: calc(100% - 20px); top: 20px; }
 }
+@media (max-width: 640px) {
+  .letter-paper::before { top: 6px; left: 12px; font-size: 13px; }
+  .section-heading h2 em { display: block; white-space: nowrap; margin-top: 4px; }
+}
