@@ -28,7 +28,6 @@
         <div class="gift-image-link">
           <img src="${escapeAttribute(imageName)}" alt="${escapeAttribute(gift.alt || gift.name || "Подарок")}" loading="lazy" />
         </div>
-        <button class="favorite-button" type="button" aria-pressed="false" aria-label="Отметить как любимую идею" title="Отметить как любимую идею"><span aria-hidden="true">♡</span></button>
       </div>
       <div class="gift-copy"><h3>${escapeHTML(gift.name || "Подарок")}</h3><p>${escapeHTML(gift.description || "")}</p></div>
     </article>`;
@@ -38,18 +37,6 @@
     return String(value).replace(/[&<>"']/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[char]));
   }
   function escapeAttribute(value) { return escapeHTML(value); }
-  giftGrid.addEventListener("click", (event) => {
-    const button = event.target.closest(".favorite-button");
-    if (!button) return;
-    const selected = button.getAttribute("aria-pressed") !== "true";
-    button.setAttribute("aria-pressed", String(selected));
-    button.setAttribute("aria-label", selected ? "Убрать отметку любимой идеи" : "Отметить как любимую идею");
-    button.title = selected ? "Убрать отметку" : "Отметить как любимую идею";
-    button.querySelector("span").textContent = selected ? "♥" : "♡";
-    button.closest(".gift-card").classList.toggle("is-favorite", selected);
-    showToast(selected ? "Подсказка отмечена как любимая" : "Отметка снята");
-  });
-
   $("#shareButton").addEventListener("click", async () => {
     if (window.location.protocol === "file:") {
       showToast("После публикации карточки здесь появится ссылка для отправки");
