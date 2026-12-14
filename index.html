@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#5879df" />
+    <meta name="description" content="Маленькая новогодняя история и вишлист участника Тайного Санты." />
+    <title>Тайный Санта — новогодняя карточка</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="snowfall" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <header class="topbar">
+      <a class="wordmark" href="#top" aria-label="Тайный Санта — наверх">
+        <span class="brand-stamp" aria-hidden="true">✳</span>
+        <span>ТАЙНЫЙ<br />САНТА</span>
+      </a>
+      <div class="top-actions">
+        <button class="share-button" id="shareButton" type="button"><span aria-hidden="true">↗</span><span>КОПИРОВАТЬ ССЫЛКУ</span></button>
+        <button class="snow-toggle" id="snowToggle" type="button" aria-pressed="true">
+          <span aria-hidden="true">✳</span><span class="snow-toggle-label">Снег идёт</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero page-shell" aria-labelledby="heroTitle">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="team-kicker"><span class="mini-rule"></span><span id="teamName">Сладкие булочки</span></p>
+            <h1 id="heroTitle">ВРЕМЯ<br />ВЕРИТЬ<br /><span class="hero-title-lastline">В ЧУДЕСА</span></h1>
+            <div class="hero-actions">
+              <button class="open-letter" id="openLetter" type="button" aria-controls="letterReveal" aria-expanded="false" aria-pressed="false">
+                <span class="button-seal" aria-hidden="true">✳</span>
+                <span><b>ЗАЖЕЧЬ ОГНИ</b><small>и открыть секретное письмо</small></span>
+                <span class="button-arrow" aria-hidden="true">↗</span>
+              </button>
+            </div>
+            <p class="hero-footnote"><span aria-hidden="true">✦</span> Внутри — наши пожелания к подарку.</p>
+          </div>
+
+          <div class="hero-art" id="heroArt" aria-label="Яркая иллюстрация новогодней ёлки с игрушками">
+            <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+            <span class="year-mark" aria-hidden="true">20<br /><b>27</b></span>
+            <span class="year-star year-star-one" aria-hidden="true">✦</span><span class="year-star year-star-two" aria-hidden="true">✧</span>
+            <span class="art-label label-right">СРОК ОТПРАВКИ<br />ДО 28 ДЕКАБРЯ</span>
+            <img class="mail-vignette" src="hero-tree.svg" alt="Геометрическая зелёная ёлка, украшенная яркими шарами, звёздами и подарками" />
+            <img class="bauble-glows" src="bauble-glows.svg" alt="" aria-hidden="true" />
+            <button class="postmark" id="stampButton" type="button" aria-label="Нажми на красную ёлочную игрушку — там спрятана подсказка"><i class="bauble-thread" aria-hidden="true"></i><b aria-hidden="true">✦</b></button>
+            <span class="stamp-note" id="stampNote" role="status" hidden></span>
+            <span class="spark spark-one" aria-hidden="true">✦</span><span class="spark spark-two" aria-hidden="true">✧</span>
+          </div>
+        </div>
+        <div class="letter-reveal" id="letterReveal" hidden>
+          <div class="letter-paper">
+            <span class="letter-topline">ПИСЬМО ДЛЯ ИМБИРНЫХ ПРЯНИКОВ <span>✳</span></span>
+            <p class="letter-greeting" id="greetingText"></p>
+            <p id="aboutText"></p>
+            <button class="wish-cta" id="showWishlist" type="button">ЗАГЛЯНУТЬ В СПИСОК ЖЕЛАНИЙ <span aria-hidden="true">↓</span></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="wishlist-section page-shell" id="wishlist" aria-labelledby="wishlistHeading">
+        <div class="section-heading">
+          <div>
+          <h2 id="wishlistHeading">Вишлист <em id="wishlistSuffix">под ёлочку</em></h2>
+          </div>
+          <p class="wishlist-about" id="wishlistAbout"></p>
+        </div>
+        <div class="wishlist-locked" id="wishlistLocked">
+          <span class="lock-ornament" aria-hidden="true">✳</span>
+          <p>Письмо ещё запечатано</p>
+          <span>Сначала зажгите огни на ёлочке!</span>
+        </div>
+        <div class="gift-grid" id="giftGrid" hidden></div>
+      </section>
+
+      <section class="postscript page-shell" aria-label="Новогоднее поздравление">
+        <button class="ornament-button" id="ornamentButton" type="button" aria-label="Открыть новогоднее поздравление" aria-controls="postscriptMessage" aria-expanded="false">
+          <span class="ornament-cap"></span><span class="ornament-ball">✦</span>
+        </button>
+        <p class="postscript-message" id="postscriptMessage" role="status" hidden>Счастливого Нового года!</p>
+      </section>
+    </main>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="wishlist.config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

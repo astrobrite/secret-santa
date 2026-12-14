@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" fill="none">
+  <ellipse cx="239" cy="294" rx="152" ry="13" fill="#233D33" opacity=".1"/>
+  <g transform="rotate(-8 170 150)">
+    <path d="m84 108 20-13h157l18 13v73l-18 13H104l-20-13v-73Z" fill="#6E3826"/>
+    <path d="M104 108h157v73H104z" fill="#A4472D"/>
+    <path d="M119 124h126v41H119z" fill="#F7F1DE"/>
+    <path d="M127 133h110v22H127z" fill="#E84032"/>
+    <text x="182" y="149" fill="#FFF8E9" font-family="Arial,sans-serif" font-size="13" font-weight="800" text-anchor="middle" letter-spacing="1">SNICKERS</text>
+    <path d="m98 108-14 11v51l14 11m163-73 18 12v50l-18 12" stroke="#D8A66C" stroke-width="3" stroke-dasharray="3 4"/>
+  </g>
+  <g transform="rotate(7 317 146)">
+    <path d="m224 90 18-12h156l18 12v72l-18 13H242l-18-13V90Z" fill="#F2CE45"/>
+    <path d="M242 90h156v72H242z" fill="#5579D9"/>
+    <path d="M257 108h126v36H257z" fill="#FFF8E9"/>
+    <path d="M263 116h114v20H263z" fill="#AFC6F8"/>
+    <text x="320" y="131" fill="#31513D" font-family="Arial,sans-serif" font-size="12" font-weight="800" text-anchor="middle" letter-spacing=".7">MILKY WAY</text>
+    <path d="m242 90-18 11v50l18 11m156-72 18 11v50l-18 11" stroke="#FFF8E9" stroke-width="3" stroke-dasharray="3 4"/>
+  </g>
+  <g transform="rotate(-2 252 239)">
+    <path d="m151 211 17-11h164l17 11v57l-17 11H168l-17-11v-57Z" fill="#E84032"/>
+    <path d="M168 211h164v57H168z" fill="#F2CE45"/>
+    <path d="M183 222h134v34H183z" fill="#A4472D"/>
+    <path d="M195 229h110v20H195z" fill="#F7F1DE"/>
+    <text x="250" y="243" fill="#A4472D" font-family="Arial,sans-serif" font-size="12" font-weight="800" text-anchor="middle" letter-spacing="1">BABY FOX</text>
+    <path d="m168 211-17 11v35l17 11m164-57 17 11v35l-17 11" stroke="#FFF8E9" stroke-width="3" stroke-dasharray="3 4"/>
+  </g>
+  <path d="m90 221 4 11 11 4-11 4-4 11-4-11-11-4 11-4 4-11Zm304-93 3 9 9 3-9 3-3 9-3-9-9-3 9-3 3-9Z" fill="#E84032"/>
+  <circle cx="106" cy="247" r="5" fill="#31513D"/><circle cx="377" cy="215" r="5" fill="#31513D"/>
+</svg>
