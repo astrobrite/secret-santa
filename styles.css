@@ -63,7 +63,7 @@ a { color: inherit; }
 .topline-right span { color: var(--red); margin-left: 9px; }
 .hero-grid { display: grid; grid-template-columns: .92fr 1.08fr; min-height: 566px; position: relative; z-index: 1; }
 .hero-copy { padding: 67px 0 46px 8.4%; align-self: center; position: relative; z-index: 1; }
-.team-kicker { display: flex; align-items: center; gap: 11px; margin: 0 0 30px; text-transform: uppercase; font-size: 8px; letter-spacing: .16em; font-weight: 750; color: #68796d; }
+.team-kicker { display: flex; align-items: center; gap: 11px; margin: 0 0 30px; text-transform: uppercase; font-size: 12px; letter-spacing: .16em; font-weight: 750; color: #68796d; }
 .team-kicker span:last-child { color: var(--red); }
 .mini-rule { width: 21px; height: 1px; background: var(--red); }
 h1, h2, h3, p { margin-top: 0; }
@@ -198,7 +198,7 @@ h1, h2, h3, p { margin-top: 0; }
   .topbar { height: 70px; }.top-note { display: none; }.top-actions { gap: 11px; }.snow-toggle { font-size: 8px; }.share-button { gap: 4px; font-size: 7px; letter-spacing: .06em; }.share-button > span:first-child { font-size: 13px; }
   .hero { margin-top: 14px; min-height: 0; }.hero-topline { height: 43px; margin-inline: 17px; font-size: 6px; }.topline-right { max-width: 120px; text-align: right; line-height: 1.5; }
   .hero-grid { display: flex; flex-direction: column; min-height: 0; }
-  .hero-copy { padding: 38px 23px 0; }.team-kicker { gap: 7px; margin-bottom: 23px; font-size: 7px; }.mini-rule { width: 13px; }
+  .hero-copy { padding: 38px 23px 0; }.team-kicker { gap: 7px; margin-bottom: 23px; font-size: 10px; }.mini-rule { width: 13px; }
   .hero h1 { font-size: clamp(63px, 17vw, 91px); margin-bottom: 17px; }.hero-lede { font-size: 12px; max-width: 340px; margin-bottom: 20px; }
   .open-letter { width: 100%; min-width: 0; }.hero-footnote { margin-top: 12px; font-size: 11px; }
   .hero-art { min-height: 350px; margin-top: 5px; }.hero-art::before { width: 76vw; top: 30px; }.art-orbit { width: 84vw; top: 15px; }.orbit-two { width: 70vw; top: 38px; }
